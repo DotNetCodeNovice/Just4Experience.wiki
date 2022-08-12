@@ -1,0 +1,1 @@
+Howto create a wiki!
